@@ -2,9 +2,9 @@
 document_id: university_astronomy_en:study-path
 series_id: university_astronomy_en:_index
 series_part: 95
-document_version: 1.0.3
+document_version: "1.0.4"
 created: '2026-11-27'
-updated: '2026-11-29'
+updated: "2026-12-01"
 title: Study path – Astronomy
 author: Stephan Kühn
 document_type: Study path
